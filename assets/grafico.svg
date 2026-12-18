@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" role="img" aria-label="Dwarf planet diameters">
+<rect width="880" height="520" fill="#120a24"/>
+<text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#f3efff">ARA 1454 — Small worlds by diameter (km)</text>
+<text x="40" y="98" font-family="monospace" font-size="15" fill="#e9e2ff">Pluto</text>
+<rect x="170" y="78" width="560.0" height="26" rx="13" fill="#c4b5fd"/>
+<text x="742.0" y="98" font-family="monospace" font-size="14" fill="#c4b5fd">2377 km · 39.48 AU</text>
+<text x="40" y="140" font-family="monospace" font-size="15" fill="#e9e2ff">Eris</text>
+<rect x="170" y="120" width="548.0" height="26" rx="13" fill="#f472b6"/>
+<text x="730.0" y="140" font-family="monospace" font-size="14" fill="#c4b5fd">2326 km · 67.8 AU</text>
+<text x="40" y="182" font-family="monospace" font-size="15" fill="#e9e2ff">Haumea</text>
+<rect x="170" y="162" width="367.5" height="26" rx="13" fill="#818cf8"/>
+<text x="549.5" y="182" font-family="monospace" font-size="14" fill="#c4b5fd">1560 km · 43.2 AU</text>
+<text x="40" y="224" font-family="monospace" font-size="15" fill="#e9e2ff">Makemake</text>
+<rect x="170" y="204" width="336.9" height="26" rx="13" fill="#818cf8"/>
+<text x="518.9" y="224" font-family="monospace" font-size="14" fill="#c4b5fd">1430 km · 45.4 AU</text>
+<text x="40" y="266" font-family="monospace" font-size="15" fill="#e9e2ff">Gonggong</text>
+<rect x="170" y="246" width="289.8" height="26" rx="13" fill="#f472b6"/>
+<text x="471.8" y="266" font-family="monospace" font-size="14" fill="#c4b5fd">1230 km · 67.4 AU</text>
+<text x="40" y="308" font-family="monospace" font-size="15" fill="#e9e2ff">Quaoar</text>
+<rect x="170" y="288" width="256.8" height="26" rx="13" fill="#818cf8"/>
+<text x="438.8" y="308" font-family="monospace" font-size="14" fill="#c4b5fd">1090 km · 43.7 AU</text>
+<text x="40" y="350" font-family="monospace" font-size="15" fill="#e9e2ff">Sedna</text>
+<rect x="170" y="330" width="234.4" height="26" rx="13" fill="#38bdf8"/>
+<text x="416.4" y="350" font-family="monospace" font-size="14" fill="#c4b5fd">995 km · 506 AU</text>
+<text x="40" y="392" font-family="monospace" font-size="15" fill="#e9e2ff">Ceres</text>
+<rect x="170" y="372" width="221.5" height="26" rx="13" fill="#fbbf24"/>
+<text x="403.5" y="392" font-family="monospace" font-size="14" fill="#c4b5fd">940 km · 2.77 AU</text>
+<text x="40" y="434" font-family="monospace" font-size="15" fill="#e9e2ff">Orcus</text>
+<rect x="170" y="414" width="214.4" height="26" rx="13" fill="#c4b5fd"/>
+<text x="396.4" y="434" font-family="monospace" font-size="14" fill="#c4b5fd">910 km · 39.4 AU</text>
+<text x="40" y="476" font-family="monospace" font-size="15" fill="#e9e2ff">Salacia</text>
+<rect x="170" y="456" width="199.3" height="26" rx="13" fill="#818cf8"/>
+<text x="381.3" y="476" font-family="monospace" font-size="14" fill="#c4b5fd">846 km · 42.2 AU</text>
+<text x="40" y="505" font-family="monospace" font-size="13" fill="#a99fd0">Approximate published values · color = dynamical region</text>
+</svg>
