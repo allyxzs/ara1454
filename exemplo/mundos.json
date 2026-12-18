@@ -1,0 +1,94 @@
+{
+  "worlds": [
+    {
+      "name": "Ceres",
+      "diameter_km": 940,
+      "semi_major_au": 2.77,
+      "period_years": 4.6,
+      "moons": 0,
+      "discovery_year": 1801,
+      "region": "asteroid_belt"
+    },
+    {
+      "name": "Pluto",
+      "diameter_km": 2377,
+      "semi_major_au": 39.48,
+      "period_years": 247.9,
+      "moons": 5,
+      "discovery_year": 1930,
+      "region": "plutino"
+    },
+    {
+      "name": "Orcus",
+      "diameter_km": 910,
+      "semi_major_au": 39.4,
+      "period_years": 245,
+      "moons": 1,
+      "discovery_year": 2004,
+      "region": "plutino"
+    },
+    {
+      "name": "Salacia",
+      "diameter_km": 846,
+      "semi_major_au": 42.2,
+      "period_years": 274,
+      "moons": 1,
+      "discovery_year": 2004,
+      "region": "kuiper"
+    },
+    {
+      "name": "Haumea",
+      "diameter_km": 1560,
+      "semi_major_au": 43.2,
+      "period_years": 284,
+      "moons": 2,
+      "discovery_year": 2004,
+      "region": "kuiper"
+    },
+    {
+      "name": "Quaoar",
+      "diameter_km": 1090,
+      "semi_major_au": 43.7,
+      "period_years": 288,
+      "moons": 1,
+      "discovery_year": 2002,
+      "region": "kuiper"
+    },
+    {
+      "name": "Makemake",
+      "diameter_km": 1430,
+      "semi_major_au": 45.4,
+      "period_years": 305,
+      "moons": 1,
+      "discovery_year": 2005,
+      "region": "kuiper"
+    },
+    {
+      "name": "Gonggong",
+      "diameter_km": 1230,
+      "semi_major_au": 67.4,
+      "period_years": 554,
+      "moons": 1,
+      "discovery_year": 2007,
+      "region": "scattered"
+    },
+    {
+      "name": "Eris",
+      "diameter_km": 2326,
+      "semi_major_au": 67.8,
+      "period_years": 558,
+      "moons": 1,
+      "discovery_year": 2005,
+      "region": "scattered"
+    },
+    {
+      "name": "Sedna",
+      "diameter_km": 995,
+      "semi_major_au": 506,
+      "period_years": 11400,
+      "moons": 0,
+      "discovery_year": 2003,
+      "region": "detached"
+    }
+  ]
+}
